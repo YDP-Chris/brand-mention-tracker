@@ -1,0 +1,27 @@
+{
+  "name": "brand-mention-tracker",
+  "version": "1.0.0",
+  "description": "RSS-based brand monitoring tool that tracks mentions across multiple sources",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve -s .",
+    "build": "echo 'Static build ready'",
+    "start": "npx serve -s ."
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "emailjs-com": "^3.2.0"
+  },
+  "devDependencies": {
+    "@babel/standalone": "^7.23.0"
+  },
+  "keywords": [
+    "brand-monitoring",
+    "rss",
+    "sentiment-analysis",
+    "mentions-tracker"
+  ],
+  "author": "Foundry AI",
+  "license": "MIT"
+}
